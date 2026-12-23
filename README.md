@@ -13,7 +13,7 @@ used for several objects for naming convention.
 
 
 <p align="center">
-  <img src="img/traffic-flow.svg" 
+  <img src="img/DVWA_Azure.png" 
 </p>
 
 
